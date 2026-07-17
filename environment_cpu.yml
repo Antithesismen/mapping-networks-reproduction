@@ -1,0 +1,17 @@
+name: mapping_net_cpu
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+
+  - pytorch>=2.0,<3.0
+  - torchvision>=0.15,<1.0
+  - cpuonly
+
+  - matplotlib>=3.5
+  - numpy>=1.21,<2.0
+
+  - pip

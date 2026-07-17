@@ -1,0 +1,8 @@
+# mapping_net 项目依赖 (pip)
+# PyTorch 建议先通过 conda 安装以获得正确 CUDA 支持:
+#   conda install pytorch torchvision pytorch-cuda=12.1 -c pytorch -c nvidia
+# 然后:
+#   pip install -r requirements.txt
+
+matplotlib>=3.5
+numpy>=1.21,<2.0

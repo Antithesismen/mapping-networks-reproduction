@@ -1,0 +1,22 @@
+name: mapping_net
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+
+  # PyTorch (CUDA 12.x, 兼容 RTX 30/40 系列)
+  - pytorch>=2.0,<3.0
+  - torchvision>=0.15,<1.0
+  - pytorch-cuda=12.1
+
+  # 可视化
+  - matplotlib>=3.5
+
+  # 基础依赖
+  - numpy>=1.21,<2.0
+
+  - pip

@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or its reproduction analysis, please cite it as below."
+title: "Mapping Networks — Reproduction with Minimal Necessary Fixes"
+abstract: >-
+  An independent reproduction of "Mapping Networks" (arXiv:2602.19134v1)
+  with three minimal engineering fixes (per-block de-mean normalization,
+  W gain with retuned modulation scale, trainable per-layer gains) that
+  resolve reproducible failure modes of a literal implementation
+  (logits explosion from DC-component amplification; tanh operating
+  entirely in its linear region).
+authors:
+  - family-names: Li                # 李
+    given-names: Zehuan             # 泽寰
+    email: "li136524@163.com"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # 如有 ORCID 建议填写
+url: "https://github.com/Antithesismen/mapping-networks-reproduction"
+version: 1.0.0
+date-released: 2026-07-17
+license: Apache-2.0
+keywords:
+  - hypernetworks
+  - parameter generation
+  - low-dimensional manifold
+  - weight-manifold hypothesis
+  - reproduction
+references:
+  - authors:
+      - family-names: Mukherjee
+        given-names: "Lord Sen Shyamapada"
+    title: "Mapping Networks"
+    type: article
+    year: 2026
+    url: "https://arxiv.org/abs/2602.19134v1"
+    notes: "Original paper reproduced by this repository"
